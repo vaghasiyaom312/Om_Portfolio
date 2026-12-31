@@ -38,7 +38,7 @@ const en = {
   },
   about: {
     statement: "I learned operations on the floor, at peak hour, with a team that has to get it right.",
-    p1a: "At Draco GmbH in Berlin I managed inventory and shift planning for 18 months. I ",
+    p1a: "At KILLSTAR in Berlin I managed inventory and shift planning for 18 months. I ",
     p1b: "cut inventory waste by 10%",
     p1c: " through FIFO stock rotation, regular counts and closer tracking of expiry dates.",
     p2: "I study International Business Management at Hochschule Furtwangen. I have also completed a data science course covering Python, data analysis and machine learning, so I can work with the numbers behind a process as well as the process itself.",
@@ -119,7 +119,7 @@ const de: Ui = {
   },
   about: {
     statement: "Operations habe ich im laufenden Betrieb gelernt, zur Stoßzeit, in einem Team, bei dem es stimmen muss.",
-    p1a: "Bei der Draco GmbH in Berlin war ich 18 Monate für Bestand und Schichtplanung verantwortlich. Den ",
+    p1a: "Bei KILLSTAR in Berlin war ich 18 Monate für Bestand und Schichtplanung verantwortlich. Den ",
     p1b: "Warenverlust habe ich um 10 % gesenkt",
     p1c: ": durch FIFO-Rotation, regelmäßige Inventuren und genauere Überwachung der Ablaufdaten.",
     p2: "Ich studiere International Business Management an der Hochschule Furtwangen. Außerdem habe ich einen Data-Science-Kurs zu Python, Datenanalyse und Machine Learning abgeschlossen. So kann ich mit den Zahlen hinter einem Prozess genauso arbeiten wie mit dem Prozess selbst.",

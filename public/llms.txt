@@ -2,7 +2,7 @@
 
 > International Business Management student at Hochschule Furtwangen University (HFU), Germany. 18 months in inventory and shift planning. Looking for a working student role or internship in operations, supply chain or logistics in Germany.
 
-- Experience: Inventory & Shift Manager, Draco GmbH, Berlin, February 2025 to July 2026. Reduced inventory waste by 10%.
+- Experience: Inventory & Shift Manager, KILLSTAR, Berlin, February 2025 to July 2026. Reduced inventory waste by 10%.
 - Skills: inventory management, stock control, FIFO, shift planning, staff scheduling, reporting, SQL, Power BI, pivot tables, Python.
 - Course: The Ultimate Job Ready Data Science Course, CodeWithHarry, September 2025.
 - Languages: English (full professional proficiency), German (limited working proficiency).

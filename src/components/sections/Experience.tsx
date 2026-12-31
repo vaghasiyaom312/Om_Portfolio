@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import StretchTitle from "@/components/motion/StretchTitle";
 import Disclosure, { PlusMinus } from "@/components/ui/Disclosure";
 import { useI18n } from "@/i18n/I18nProvider";
@@ -19,10 +20,15 @@ export default function Experience() {
               <p className="whitespace-nowrap text-fern md:col-span-3">{exp.duration}</p>
               <div className="md:col-span-9">
                 <h3 className="display stretch text-[1.75rem] leading-[1.05] tracking-[-0.02em] md:text-[clamp(2rem,3.4vw,3.25rem)]">{exp.role}</h3>
-                <p className="mt-3 text-lg text-lilac">
-                  {exp.company}, {exp.location}
-                </p>
-                <p className="mt-1 text-fern">{exp.type}</p>
+                <div className="mt-5 flex items-center gap-4">
+                  <Image src={exp.logo} alt="" width={80} height={80} unoptimized className="h-14 w-14 shrink-0 rounded-lg border border-fern/40" />
+                  <div>
+                    <p className="text-lg text-lilac">
+                      {exp.company}, {exp.location}
+                    </p>
+                    <p className="text-fern">{exp.type}</p>
+                  </div>
+                </div>
                 <p className="mt-6 max-w-[62ch] text-lg">{exp.summary}</p>
                 <div className="mt-4 max-w-[62ch]">
                   <Disclosure

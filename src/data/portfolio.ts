@@ -80,8 +80,9 @@ const raw = {
 
   experiences: [
     {
-      id: "draco",
-      company: "Draco GmbH",
+      id: "killstar",
+      company: "KILLSTAR",
+      logo: "/killstar.png",
       startDate: "2025-02",
       endDate: "2026-07",
       duration: "02/2025 – 07/2026",
@@ -142,8 +143,8 @@ const raw = {
     {
       id: "waste",
       name: l("10% less waste", "10 % weniger Verlust"),
-      subtitle: l("What changed in daily stock work at Draco GmbH", "Was sich in der täglichen Bestandsarbeit bei der Draco GmbH geändert hat"),
-      context: l("Work result, Draco GmbH, Berlin, 02/2025 – 07/2026", "Ergebnis aus dem Beruf, Draco GmbH, Berlin, 02/2025 – 07/2026"),
+      subtitle: l("What changed in daily stock work at KILLSTAR", "Was sich in der täglichen Bestandsarbeit bei KILLSTAR geändert hat"),
+      context: l("Work result, KILLSTAR, Berlin, 02/2025 – 07/2026", "Ergebnis aus dem Beruf, KILLSTAR, Berlin, 02/2025 – 07/2026"),
       description: l(
         "Three habits brought inventory waste down: FIFO stock rotation, regular stock counts, and closer tracking of expiry dates and slow-moving items.",
         "Drei Gewohnheiten haben den Warenverlust gesenkt: FIFO-Rotation, regelmäßige Inventuren und eine genauere Überwachung von Ablaufdaten und Langsamdrehern.",
@@ -183,8 +184,8 @@ const raw = {
     {
       question: l("What experience does Om bring?", "Welche Erfahrung bringt Om mit?"),
       answer: l(
-        "18 months as Inventory & Shift Manager at Draco GmbH in Berlin, from February 2025 to July 2026. The work covered stock control, shift planning, stock reports and reorder suggestions, and inventory waste fell by 10%.",
-        "18 Monate als Inventory & Shift Manager bei der Draco GmbH in Berlin, von Februar 2025 bis Juli 2026. Dazu gehörten Bestandskontrolle, Schichtplanung, Bestandsberichte und Bestellvorschläge. Der Warenverlust sank um 10 %.",
+        "18 months as Inventory & Shift Manager at KILLSTAR in Berlin, from February 2025 to July 2026. The work covered stock control, shift planning, stock reports and reorder suggestions, and inventory waste fell by 10%.",
+        "18 Monate als Inventory & Shift Manager bei KILLSTAR in Berlin, von Februar 2025 bis Juli 2026. Dazu gehörten Bestandskontrolle, Schichtplanung, Bestandsberichte und Bestellvorschläge. Der Warenverlust sank um 10 %.",
       ),
     },
     {
