@@ -1,0 +1,100 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background-color: theme("colors.paper");
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: theme("colors.paper");
+    color: theme("colors.ink");
+    font-family: theme("fontFamily.sans");
+    font-size: 1.0625rem;
+    line-height: 1.6;
+    overflow-x: clip;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  ::selection {
+    background: theme("colors.amber");
+    color: theme("colors.ink");
+  }
+
+  :focus-visible {
+    outline: 3px solid currentColor;
+    outline-offset: 3px;
+  }
+
+  section[id] {
+    scroll-margin-top: 0;
+  }
+}
+
+@layer components {
+  .shell {
+    @apply mx-auto w-full max-w-[100rem] px-5 md:px-10;
+  }
+
+  .display {
+    font-weight: 800;
+    font-variation-settings: "wdth" 100;
+  }
+
+  /* Letters widen slowly when the surrounding .group is hovered. */
+  .stretch {
+    font-variation-settings: "wdth" 100;
+    transition: font-variation-settings 0.9s theme("transitionTimingFunction.glide");
+  }
+  @media (hover: hover) {
+    .group:hover .stretch {
+      font-variation-settings: "wdth" 122;
+    }
+  }
+
+  .btn {
+    @apply inline-flex min-h-[3rem] items-center justify-center gap-2 whitespace-nowrap rounded-full border-2 border-ink px-6 font-semibold transition-colors duration-500 ease-glide;
+  }
+  .btn-solid {
+    @apply btn bg-ink text-paper hover:bg-amber hover:text-ink;
+  }
+  .btn-line {
+    @apply btn hover:bg-ink hover:text-paper;
+  }
+
+  .link {
+    @apply underline decoration-current decoration-1 underline-offset-4 transition-[text-decoration-thickness] hover:decoration-[3px];
+  }
+
+  .field {
+    @apply w-full rounded-xl border-2 border-ink bg-paper px-4 py-3 text-base text-ink placeholder:text-moss;
+  }
+
+  .skip-link {
+    @apply fixed left-3 top-3 z-[100] -translate-y-24 rounded-full bg-ink px-5 py-3 font-semibold text-paper focus:translate-y-0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  header,
+  video,
+  form,
+  .no-print {
+    display: none !important;
+  }
+  .disclosure {
+    grid-template-rows: 1fr !important;
+  }
+}
