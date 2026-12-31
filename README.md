@@ -2,6 +2,8 @@
 
 Portfolio of Om Vaghasiya, International Business Management student at Hochschule Furtwangen, with a focus on operations and supply chain. In English and German.
 
+**Live:** https://omvaghasiya.vercel.app
+
 Built with Next.js, React, TypeScript, Tailwind CSS, Framer Motion and Lenis.
 
 ## Run it

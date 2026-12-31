@@ -1,6 +1,5 @@
-/** Order: own domain, then the address Vercel assigns, then local development. */
-const vercel = process.env.VERCEL_PROJECT_PRODUCTION_URL;
-const url = process.env.NEXT_PUBLIC_SITE_URL || (vercel ? `https://${vercel}` : "http://localhost:3000");
+/** The public address. NEXT_PUBLIC_SITE_URL overrides it, for example for your own domain. */
+const url = process.env.NEXT_PUBLIC_SITE_URL || "https://omvaghasiya.vercel.app";
 
 export const siteConfig = {
   url: url.replace(/\/$/, ""),
